@@ -35,3 +35,11 @@ a { color: var(--accent); }
 .lang a { border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; text-decoration: none; }
 hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
 footer { color: var(--muted); font-size: 14px; margin-top: 48px; }
+.scroll { overflow-x: auto; margin: 8px 0 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+td.nowrap { white-space: nowrap; }
+.cta { border-color: var(--accent); }
+.badge { margin: 8px 0 0; }
+.badge img { display: block; height: auto; max-width: 220px; margin-left: -12px; }

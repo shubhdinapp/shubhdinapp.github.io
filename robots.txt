@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shubhdinapp.github.io/sitemap.xml
